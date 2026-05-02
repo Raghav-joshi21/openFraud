@@ -3,3 +3,9 @@ langchain-openai
 langfuse>=3,<4
 python-dotenv
 ulid-py
+pydantic
+pandas
+geopy
+openai
+httpx
+tiktoken
