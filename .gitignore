@@ -1,0 +1,10 @@
+.env
+Brave New World - train/
+Brave New World - validation/
+Deus Ex - train/
+Deus Ex - validation/
+The Truman Show - validation/
+*.zip
+*.txt
+__pycache__/
+.DS_Store
