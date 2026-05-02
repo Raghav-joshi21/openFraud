@@ -1,0 +1,12 @@
+# Task Checklists
+- [x] Initialize Python project structure and create `src` directory
+- [x] Create `requirements.txt`
+- [x] Implement robust data models for easy agent parsing in `src/models.py`
+- [x] Implement data loading utilities in `src/data_loader.py` (parse JSONs and CSVs)
+- [x] Implement the Deterministic Heuristics Agent inside `src/agents/heuristic_agent.py`
+- [x] Implement the LLM API client wrapper inside `src/agents/llm_client.py`
+- [x] Implement the Behavioral Agent (LLM based phishing/vishing check) inside `src/agents/behavioral_agent.py`
+- [x] Implement the Judge Agent in `src/agents/judge_agent.py`
+- [x] Create `main.py` pipeline orchestrator
+- [x] Run test on Brave New World training dataset
+- [x] Complete documentation for user constraints

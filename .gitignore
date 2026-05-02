@@ -1,0 +1,15 @@
+.env
+Brave New World - train/
+Brave New World - validation/
+Deus Ex - train/
+Deus Ex - validation/
+The Truman Show - train/
+The Truman Show - validation/
+task/
+tracking/
+datasets/
+DOCS/*.pdf
+results/*.txt
+*.zip
+__pycache__/
+.DS_Store
